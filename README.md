@@ -26,7 +26,7 @@
 
 用 Windows PowerShell 运行 `.\build.ps1` 重新编译。界面使用 Window.xaml 和 Desktop.cs，卸载与清理逻辑在 Cleanup.cs。WorkflowTests.cs 为独立模拟测试，使用模拟入口检查流程顺序。
 
-运行模拟测试不会调用实际卸载程序。
+运行模拟测试不会调用实际卸载程序（本程序开发含ai生成内容）。
 
 ```powershell
 & "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe" /nologo /codepage:65001 /platform:x64 /out:WorkflowTests.exe /reference:System.ServiceProcess.dll Cleanup.cs WorkflowTests.cs
